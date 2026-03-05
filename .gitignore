@@ -1,0 +1,13 @@
+# Database files
+products.db
+
+# Windows specifics
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Mac specifics
+.DS_Store
+
+# PHP/Web specifics
+*.log
